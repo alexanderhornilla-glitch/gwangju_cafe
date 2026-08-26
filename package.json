@@ -1,0 +1,14 @@
+{
+  "name": "gwangju-cafe",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "serve": "python server.py",
+    "seed": "node scripts/seed.js",
+    "set-admin": "node scripts/admin.js"
+  },
+  "dependencies": {
+    "firebase-admin": "13.0.2"
+  }
+}
